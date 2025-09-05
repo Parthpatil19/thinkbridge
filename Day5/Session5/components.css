@@ -1,0 +1,59 @@
+/* ---------------- Hover and Focus Transitions ---------------- */
+
+/* Button with scale and color transition */
+.button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease; /* smooth transition */
+    margin: 10px;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #45a049; /* subtle color change */
+    transform: scale(1.05);    /* small scale-up effect */
+    outline: none;             /* remove default focus outline */
+}
+
+/* Card with shadow and lift effect */
+.card {
+    width: 250px;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: inline-block;
+}
+
+.card:hover,
+.card:focus-within {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+section {
+    margin-bottom: 40px;
+}
+#head{
+    
+    background-color: rgb(237, 184, 10);
+}
+
