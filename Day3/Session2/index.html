@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup</title>
+</head>
+<body>
+  <header><h1></h1></header>
+  <div class="form">
+    <form aria-label="Signup form">
+      <fieldset>
+        <section>
+          <h1 id="formTitle">Welcome to Thinkbridge</h1> 
+
+          <label for="name">Your Name</label> <br>
+          <input id="name" type="text" placeholder="Your name" required aria-required="true" aria-describedby="nameHelp" /><br>
+          <br>
+
+          <label for="email">Email</label> <br>
+          <input id="email" type="email" placeholder="you@example.com" required aria-required="true" aria-describedby="emailHelp" /><br>
+          <br>
+
+          <label for="phone">Phone</label> <br>
+          <input id="phone" type="tel" placeholder="+91 xxxxxxxxxx" required aria-required="true" aria-describedby="phoneHelp" /><br>
+          <br>
+
+          <label for="password">Password</label> <br>
+          <input id="password" type="password" placeholder="Choose a strong password" required aria-required="true" aria-describedby="passwordHelp" /><br>
+          <br>       
+
+          <input class="button" type="submit" value="Sign In" aria-label="Submit signup form" />
+        </section> 
+        <br>
+        <section>
+          <div>Already have an account? <a href="">Login</a></div>
+        </section>
+      </fieldset>
+    </form>            
+  </div>
+</body>
+</html>

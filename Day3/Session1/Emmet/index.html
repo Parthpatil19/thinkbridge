@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emmet Abbrevations</title>
+  </head>
+  <body>
+    <!-- Child: '>'    -->
+
+    <!--article>section>nav>ul>li-->
+    <article>
+      <section>
+        <nav>
+          <ul>
+            <li>This is Child abbreviations</li>
+          </ul>
+        </nav>
+      </section>
+    </article>
+
+    <!-- Multiplication: '*' -->
+
+    <!--article>section>ul>li*5 -->
+    <article>
+      <section>
+        <ul>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </section>
+    </article>
+
+    <!--ID and CLASS Attributes-->
+
+    <!--Id Atrribute : '#' -->
+    <!--#Id-Attribute-->
+    <div id="Id-Attribute"></div>
+
+    <!--Class Attribute: '.'-->
+    <!--.class-attribute-->
+    <div class="class-attribute"></div>
+
+    <!-- Sibling: '+' -->
+
+    <!--article+section+div+p+ul+li-->
+    <article></article>
+    <section></section>
+    <div></div>
+    <p></p>
+    <ul></ul>
+    <li></li>
+
+    <!-- Custom attributes: '[ (attributes) ]'-->
+    <p title="Thinker"></p>
+
+    <!-- -->
+
+    <!-- Item numbering: '$' -->
+
+    <!--ul>li.item$*5-->
+    <ul>
+      <li class="item1"></li>
+      <li class="item2"></li>
+      <li class="item3"></li>
+      <li class="item4"></li>
+      <li class="item5"></li>
+    </ul>
+    <!--h$[title="item $"]{header $}*5 -->
+    <h1 title="item 1">header 1</h1>
+    <h2 title="item 2">header 2</h2>
+    <h3 title="item 3">header 3</h3>
+    <h4 title="item 4">header 4</h4>
+    <h5 title="item 5">header 5</h5>
+    <!--ul>li>div[title='item $$$']*3-->
+    <ul>
+      <li>
+        <div title="item 001"></div>
+        <div title="item 002"></div>
+        <div title="item 003"></div>
+      </li>
+    </ul>
+    <!--ul>li.item$@3*5 -->
+    <ul>
+      <li>
+        <div class="item4"></div>
+        <div class="item5"></div>
+        <div class="item6"></div>
+        <div class="item7"></div>
+        <div class="item8"></div>
+      </li>
+    </ul>
+
+    <!--Climup:'^'-->
+    <!--article>section^div>ul^li*3-->
+    <article>
+        <section></section>
+    </article>
+    <div>
+        <ul></ul>
+    </div>
+    <li></li>
+    <li></li>
+    <li></li>
+
+    <!--Grouping:'()'-->
+    <!--(article>section)>div>ul>li(footer)-->
+    <article>
+        <section></section>
+    </article>
+    <div>
+        <ul>
+            <li></li>
+            <footer></footer>
+        </ul>
+    </div>
+
+    <!--Snippet-->
+    <!--sd-->
+    <h1>This is snippet demo</h1>
+    <h1>Welcome to School</h1>
+
+
+  </body>
+</html>
+

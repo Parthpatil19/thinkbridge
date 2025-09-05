@@ -1,0 +1,53 @@
+/* selectors */
+
+/* Tag Name selector */
+p {
+    color: red;
+}
+
+/* class selector*/
+.head {
+    color: blueviolet;
+}
+
+/* id selector */
+#main-title{
+    color: brown;
+    text-align: center;
+}
+
+/* group selector */
+#main-title, .text{
+    color: rgb(90, 4, 64);
+}
+
+/* universal selector */
+*{
+    color: blue;
+}
+
+/* Descendant selector */
+.container p.highlight {
+  background-color: yellow;
+}
+
+/* box-model */
+#box{
+
+    width: 200px;
+    height: 100px;
+    margin: 15px;
+    border: 10px solid rgb(9, 145, 16);
+    padding: 30px;
+    background-color: cadetblue;
+
+}
+
+ /* cascade and inheritance  */
+ .parent {
+  color: green; /* children inherit this */
+}
+
+.override {
+  color: purple; /* overrides inheritance */
+}
